@@ -1,0 +1,6 @@
+{
+  "appId": "com.bakerykhata.app",
+  "appName": "Bakery Khata",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
